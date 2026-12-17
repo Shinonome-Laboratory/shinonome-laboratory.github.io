@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1E2440" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="hz" x1="0" x2="1">
+      <stop offset="0" stop-color="#2B3263"/><stop offset=".62" stop-color="#B8465F"/><stop offset="1" stop-color="#E3A647"/>
+    </linearGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E7D0"/><stop offset="1" stop-color="#F3EFF4"/>
+    </linearGradient>
+    <g id="kid">
+      <circle cx="0" cy="-8" r="14" fill="#C9D0DC"/>
+      <path d="M-24 26 C -22 8, -12 4, 0 4 C 12 4, 22 8, 24 26 Z" fill="#C9D0DC"/>
+    </g>
+  </defs>
+  <rect width="800" height="600" fill="#E8ECF2"/>
+  <rect x="0" y="594" width="800" height="6" fill="url(#hz)"/>
+
+  <!-- video call window -->
+  <g filter="url(#sh)"><rect x="40" y="48" width="720" height="400" rx="14" fill="#1E2440"/></g>
+
+  <!-- main tile: teacher as avatar -->
+  <rect x="58" y="66" width="500" height="320" rx="10" fill="url(#bg2)"/>
+  <!-- slide -->
+  <rect x="352" y="96" width="180" height="128" rx="8" fill="#FFFFFF"/>
+  <rect x="368" y="114" width="100" height="10" rx="5" fill="#2B3263"/>
+  <rect x="368" y="136" width="146" height="7" rx="3.5" fill="#C9D0DC"/>
+  <rect x="368" y="150" width="130" height="7" rx="3.5" fill="#C9D0DC"/>
+  <rect x="368" y="176" width="22" height="32" rx="3" fill="#6C78C9"/>
+  <rect x="396" y="164" width="22" height="44" rx="3" fill="#2B3263"/>
+  <rect x="424" y="186" width="22" height="22" rx="3" fill="#6C78C9"/>
+  <rect x="452" y="154" width="22" height="54" rx="3" fill="#B8465F"/>
+
+  <!-- avatar: original round-eared character -->
+  <g transform="translate(210 250)">
+    <path d="M-92 136 C -88 70, -50 52, 0 52 C 50 52, 88 70, 92 136 Z" fill="#2B3263"/>
+    <path d="M-22 54 L0 84 L22 54 Z" fill="#F3EFF4"/>
+    <circle cx="-62" cy="-74" r="26" fill="#E3A647"/><circle cx="-62" cy="-74" r="13" fill="#E78DA2"/>
+    <circle cx="62" cy="-74" r="26" fill="#E3A647"/><circle cx="62" cy="-74" r="13" fill="#E78DA2"/>
+    <ellipse cx="0" cy="-10" rx="82" ry="76" fill="#F0B95A"/>
+    <ellipse cx="0" cy="12" rx="52" ry="40" fill="#FBE6C4"/>
+    <ellipse cx="-30" cy="-18" rx="10" ry="13" fill="#1E2440"/>
+    <ellipse cx="30" cy="-18" rx="10" ry="13" fill="#1E2440"/>
+    <circle cx="-27" cy="-23" r="3.6" fill="#FFFFFF"/><circle cx="33" cy="-23" r="3.6" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="4" rx="8" ry="5.5" fill="#B8465F"/>
+    <path d="M-12 16 Q0 26 12 16" fill="none" stroke="#B8465F" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="-52" cy="10" rx="10" ry="6" fill="#E78DA2" opacity=".6"/>
+    <ellipse cx="52" cy="10" rx="10" ry="6" fill="#E78DA2" opacity=".6"/>
+  </g>
+  <!-- live badge -->
+  <rect x="74" y="80" width="54" height="22" rx="11" fill="#B8465F"/>
+  <circle cx="88" cy="91" r="4" fill="#FFFFFF"/>
+  <rect x="97" y="87" width="22" height="8" rx="4" fill="#FFFFFF"/>
+
+  <!-- student tiles -->
+  <g>
+    <rect x="574" y="66" width="168" height="100" rx="10" fill="#2E3560"/>
+    <use href="#kid" x="640" y="118"/>
+    <g transform="translate(704 92)"><path d="M0 6 c0 -8 12 -8 12 0 c0 -8 12 -8 12 0 c0 8 -12 14 -12 16 c0 -2 -12 -8 -12 -16 z" fill="#E78DA2" transform="scale(.9)"/></g>
+    <rect x="574" y="176" width="168" height="100" rx="10" fill="#2E3560"/>
+    <use href="#kid" x="640" y="228"/>
+    <g transform="translate(700 196)" fill="#E3A647"><rect x="0" y="6" width="8" height="18" rx="4"/><rect x="9" y="0" width="8" height="24" rx="4"/><rect x="18" y="4" width="8" height="20" rx="4"/></g>
+    <rect x="574" y="286" width="168" height="100" rx="10" fill="#2E3560"/>
+    <use href="#kid" x="640" y="338"/>
+    <g transform="translate(702 306)"><path d="M2 10 l7 7 l14 -15" fill="none" stroke="#6C78C9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <!-- control bar -->
+  <circle cx="360" cy="418" r="14" fill="#2E3560"/><circle cx="400" cy="418" r="14" fill="#2E3560"/><circle cx="440" cy="418" r="14" fill="#B8465F"/>
+  <rect x="355" y="411" width="10" height="14" rx="5" fill="#A0A7C2"/>
+  <rect x="393" y="412" width="14" height="12" rx="2" fill="#A0A7C2"/>
+  <rect x="434" y="416" width="12" height="4" rx="2" fill="#FFFFFF"/>
+
+  <!-- character picker -->
+  <g filter="url(#sh)"><rect x="40" y="470" width="470" height="96" rx="14" fill="#FFFFFF"/></g>
+  <g transform="translate(100 518)">
+    <circle r="32" fill="#F3EFF4"/>
+    <circle cx="-14" cy="-20" r="8" fill="#E3A647"/><circle cx="14" cy="-20" r="8" fill="#E3A647"/>
+    <circle cy="-2" r="20" fill="#F0B95A"/><circle cx="-7" cy="-5" r="2.6" fill="#1E2440"/><circle cx="7" cy="-5" r="2.6" fill="#1E2440"/>
+    <circle r="32" fill="none" stroke="#B8465F" stroke-width="4"/>
+    <circle cx="24" cy="24" r="11" fill="#B8465F"/>
+    <path d="M18 24 l4 4 l8 -8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(190 518)">
+    <circle r="32" fill="#F3EFF4"/>
+    <path d="M-20 -2 C -22 -26, 22 -26, 20 -2 Z" fill="#2B3263"/>
+    <circle cy="0" r="17" fill="#F6DCCB"/>
+    <path d="M-18 -4 C -16 -22, 16 -22, 18 -4 C 10 -12, -10 -12, -18 -4 Z" fill="#2B3263"/>
+    <circle cx="-6" cy="2" r="2.4" fill="#1E2440"/><circle cx="6" cy="2" r="2.4" fill="#1E2440"/>
+  </g>
+  <g transform="translate(280 518)">
+    <circle r="32" fill="#F3EFF4"/>
+    <path d="M-14 -14 l-6 -14 l14 8 z M14 -14 l6 -14 l-14 8 z" fill="#6C78C9"/>
+    <circle cy="0" r="19" fill="#A0A7C2"/>
+    <circle cx="-7" cy="-2" r="2.6" fill="#1E2440"/><circle cx="7" cy="-2" r="2.6" fill="#1E2440"/>
+    <path d="M-4 7 q4 3 8 0" fill="none" stroke="#1E2440" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(370 518)">
+    <circle r="32" fill="none" stroke="#C9D0DC" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <path d="M-10 0 h20 M0 -10 v20" stroke="#A0A7C2" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="424" y="506" width="66" height="10" rx="5" fill="#2B3263"/>
+  <rect x="424" y="524" width="48" height="8" rx="4" fill="#C9D0DC"/>
+
+  <!-- engagement result -->
+  <g filter="url(#sh)"><rect x="530" y="470" width="230" height="96" rx="14" fill="#FFFFFF"/></g>
+  <line x1="556" y1="546" x2="660" y2="546" stroke="#E8ECF2" stroke-width="2"/>
+  <rect x="566" y="516" width="26" height="30" rx="4" fill="#C9D0DC"/>
+  <rect x="604" y="488" width="26" height="58" rx="4" fill="#B8465F"/>
+  <path d="M680 536 l24 -34" stroke="#E3A647" stroke-width="5" stroke-linecap="round"/>
+  <path d="M690 500 l16 -2 l-2 16" fill="none" stroke="#E3A647" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

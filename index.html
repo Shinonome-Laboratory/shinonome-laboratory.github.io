@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- ✏️ 三种语言的网页标题 -->
+<html lang="en" data-lang="en"
+      data-title-zh="董奕成"
+      data-title-ja="董奕成"
+      data-title-en="Yicheng Dong"
+      data-title-vi="Yicheng Dong">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yicheng Dong</title>
+<meta name="claude:search" content="A multilingual personal website in English, Japanese, Vietnamese and Chinese with home, about, projects and CV tabs. Visitors switch language in the top bar and read a life story, research projects and a printable one-page resume. Calm blue-grey design with a dawn horizon line and rising sun.">
+<meta name="description" content="Yicheng Dong: who I am, what I work on, and how to reach me. 个人主页 / 個人サイト">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<div class="page">
+
+  <!-- ✏️ 导航：四个页面里的导航是同一段，改名字时四个文件都要改 -->
+  <nav class="topbar" aria-label="Site">
+    <a class="brand" href="index.html"><span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></a>
+    <div class="tabs">
+      <a href="index.html" aria-current="page"><span lang="zh-CN">首页</span><span lang="ja">ホーム</span><span lang="en">Home</span><span lang="vi">Trang chủ</span></a>
+      <a href="projects.html"><span lang="zh-CN">项目</span><span lang="ja">プロジェクト</span><span lang="en">Projects</span><span lang="vi">Dự án</span></a>
+      <a href="cv.html"><span lang="zh-CN">简历</span><span lang="ja">履歴書</span><span lang="en">CV</span><span lang="vi">CV</span></a>
+      <a href="about.html"><span lang="zh-CN">关于我</span><span lang="ja">プロフィール</span><span lang="en">About</span><span lang="vi">Giới thiệu</span></a>
+    </div>
+    <div class="langbar" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">English</button>
+      <button type="button" data-set-lang="ja">日本語</button>
+      <button type="button" data-set-lang="vi">Tiếng Việt</button>
+      <button type="button" data-set-lang="zh">中文</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 首屏：照片从地平线上升起。换照片时替换 assets/img/me.jpg -->
+    <header class="hero">
+      <div>
+        <p class="hello"><span lang="zh-CN">个人主页</span><span lang="ja">個人ウェブサイト</span><span lang="en">Personal website</span><span lang="vi">Trang cá nhân</span></p>
+        <h1><span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></h1>
+        <p class="tagline" lang="zh-CN">北陆先端科学技术大学院大学（JAIST）博士在读，研究由大语言模型驱动的教学虚拟形象及其在个性化教学中的应用。具有信息管理、汽车售后、教育创业与 AI 教学的跨领域经验。</p>
+        <p class="tagline" lang="ja">北陸先端科学技術大学院大学（JAIST）博士後期課程に在籍し、大規模言語モデルで動く教育用アバターと、その個別化学習への応用を研究しています。情報管理、自動車アフターサービス、教育事業の立ち上げ、AI 教育にわたる経験を持っています。</p>
+        <p class="tagline" lang="en">PhD candidate at the Japan Advanced Institute of Science and Technology (JAIST), researching LLM-driven teaching avatars and their use in personalized learning. My background spans information management, automotive after-sales, an education start-up and AI teaching.</p><p class="tagline" lang="vi">Nghiên cứu sinh tiến sĩ tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST), nghiên cứu nhân vật ảo giảng dạy vận hành bằng mô hình ngôn ngữ lớn và ứng dụng trong học tập cá nhân hóa. Có kinh nghiệm liên ngành trong quản lý thông tin, dịch vụ hậu mãi ô tô, khởi nghiệp giáo dục và giảng dạy AI.</p>
+      </div>
+      <div class="portrait-frame">
+        <img class="portrait-rise" src="assets/img/me.jpg" alt="Yicheng Dong" width="640" height="787">
+      </div>
+    </header>
+
+    <!-- ✏️ 近况：隔一段时间更新一下 -->
+    <section class="block">
+      <h2><span lang="zh-CN">近况</span><span lang="ja">近況</span><span lang="en">Current focus</span><span lang="vi">Hiện tại</span></h2>
+      <div class="now">
+        <div>
+          <h3><span lang="zh-CN">当前研究</span><span lang="ja">現在の研究</span><span lang="en">Research</span><span lang="vi">Nghiên cứu</span></h3>
+          <p lang="zh-CN">博士研究：使大语言模型驱动的虚拟形象习得教师的教学风格。预计 2027 年 10 月毕业。</p>
+          <p lang="ja">博士研究：大規模言語モデルで動くアバターによる、教員の授業スタイルの習得。2027年10月修了予定。</p>
+          <p lang="en">Doctoral research on LLM-driven avatars that acquire a teacher’s teaching style. Expected completion: October 2027.</p><p lang="vi">Nghiên cứu tiến sĩ về nhân vật ảo vận hành bằng mô hình ngôn ngữ lớn có khả năng học phong cách giảng dạy của giáo viên. Dự kiến hoàn thành: tháng 10/2027.</p>
+        </div>
+        <div>
+          <h3><span lang="zh-CN">最新成果</span><span lang="ja">最近の成果</span><span lang="en">Recent work</span><span lang="vi">Thành quả gần đây</span></h3>
+          <p lang="zh-CN">在 KSE 2026 国际会议上发表关于教学风格可操作化的系统综述；取得 NVIDIA AI Networking 专业认证（NCP-AIN）。</p>
+          <p lang="ja">国際会議 KSE 2026 で授業スタイルの操作化に関するシステマティックレビューを発表。NVIDIA AI Networking 認定（NCP-AIN）を取得。</p>
+          <p lang="en">Presented a systematic review on operationalizing teaching style at KSE 2026; earned the NVIDIA-Certified Professional: AI Networking (NCP-AIN).</p><p lang="vi">Trình bày bài tổng quan hệ thống về việc vận hành hóa phong cách giảng dạy tại hội nghị KSE 2026; đạt chứng chỉ NVIDIA-Certified Professional: AI Networking (NCP-AIN).</p>
+        </div>
+        <div>
+          <h3><span lang="zh-CN">关注的问题</span><span lang="ja">問題意識</span><span lang="en">Guiding question</span><span lang="vi">Câu hỏi định hướng</span></h3>
+          <p lang="zh-CN">AI 驱动的个性化教学能否成为教育资源匮乏地区的有效补充，缓解由经济差距带来的教育不平等？</p>
+          <p lang="ja">AI による個別化された授業は、教育資源の乏しい地域を補い、経済格差に起因する教育の不平等を緩和できるか。</p>
+          <p lang="en">Can AI-driven personalized teaching supplement education where resources are scarce, and reduce inequality rooted in economic disparity?</p><p lang="vi">Liệu giảng dạy cá nhân hóa dựa trên AI có thể bổ sung cho giáo dục ở những nơi thiếu nguồn lực và giảm bất bình đẳng bắt nguồn từ chênh lệch kinh tế?</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ✏️ 精选项目：挑 3 个最想让人看到的，详细介绍放在「项目」页 -->
+    <section class="block">
+      <h2><span lang="zh-CN">主要项目</span><span lang="ja">主なプロジェクト</span><span lang="en">Selected projects</span><span lang="vi">Dự án tiêu biểu</span></h2>
+      <ul class="featured">
+        <li>
+          <h3><a href="projects.html#llm-avatar"><span lang="zh-CN">大语言模型驱动的虚拟形象教学</span><span lang="ja">LLM で動くアバター授業</span><span lang="en">LLM-driven teaching avatars</span><span lang="vi">Nhân vật ảo giảng dạy vận hành bằng LLM</span></a></h3>
+          <p lang="zh-CN">博士研究：基于大语言模型的动画教学代理与教学风格建模。</p>
+          <p lang="ja">博士研究：大規模言語モデルによるアニメーション教育エージェントと授業スタイルのモデル化。</p>
+          <p lang="en">Doctoral research: LLM-based animated pedagogical agents and teaching-style modelling.</p><p lang="vi">Nghiên cứu tiến sĩ: tác tử sư phạm hoạt hình dựa trên LLM và mô hình hóa phong cách giảng dạy.</p>
+        </li>
+        <li>
+          <h3><a href="projects.html#vtuber-education"><span lang="zh-CN">虚拟形象与远程教育</span><span lang="ja">アバターと遠隔教育</span><span lang="en">Avatars in remote education</span><span lang="vi">Nhân vật ảo trong giáo dục từ xa</span></a></h3>
+          <p lang="zh-CN">硕士研究：验证虚拟形象对学习效果与学习动机的提升作用。</p>
+          <p lang="ja">修士研究：アバターが学習成果と学習意欲に与える効果の検証。</p>
+          <p lang="en">Master’s research: testing the effect of avatars on learning outcomes and motivation.</p><p lang="vi">Nghiên cứu thạc sĩ: kiểm chứng tác động của nhân vật ảo đối với kết quả và động lực học tập.</p>
+        </li>
+        <li>
+          <h3><a href="projects.html#teachinganalyzer">TeachingAnalyzer</a></h3>
+          <p lang="zh-CN">分析老师如何组织教学内容和教学动作的开源工具。</p>
+          <p lang="ja">教師が内容と教授行動をどう組み立てるかを分析するツール。</p>
+          <p lang="en">An open-source tool for analyzing how teachers structure content and teaching moves.</p><p lang="vi">Công cụ mã nguồn mở phân tích cách giáo viên tổ chức nội dung và hành vi giảng dạy.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2><span lang="zh-CN">了解更多</span><span lang="ja">詳しく見る</span><span lang="en">Learn more</span><span lang="vi">Tìm hiểu thêm</span></h2>
+      <div class="more">
+        <a href="about.html"><span lang="zh-CN">个人经历</span><span lang="ja">経歴を見る</span><span lang="en">Background</span><span lang="vi">Quá trình</span></a>
+        <a href="cv.html"><span lang="zh-CN">查看简历</span><span lang="ja">履歴書を見る</span><span lang="en">View CV</span><span lang="vi">Xem CV</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ✏️ 页脚：联系方式 -->
+  <footer class="sitefoot">
+    <ul>
+      <li><a href="https://github.com/Shinonome-Laboratory">GitHub</a></li>
+    </ul>
+    <span>© 2026 <span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></span>
+  </footer>
+</div>
+</body>
+</html>

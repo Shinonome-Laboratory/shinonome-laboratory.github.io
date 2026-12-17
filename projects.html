@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en"
+      data-title-zh="项目 | 董奕成"
+      data-title-ja="プロジェクト | 董奕成"
+      data-title-en="Projects | Yicheng Dong"
+      data-title-vi="Dự án | Yicheng Dong">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Yicheng Dong</title>
+<meta name="claude:search" content="A multilingual personal website in English, Japanese, Vietnamese and Chinese with home, about, projects and CV tabs. Visitors switch language in the top bar and read a life story, research projects and a printable one-page resume. Calm blue-grey design with a dawn horizon line and rising sun.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<div class="page">
+
+  <nav class="topbar" aria-label="Site">
+    <a class="brand" href="index.html"><span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></a>
+    <div class="tabs">
+      <a href="index.html"><span lang="zh-CN">首页</span><span lang="ja">ホーム</span><span lang="en">Home</span><span lang="vi">Trang chủ</span></a>
+      <a href="projects.html" aria-current="page"><span lang="zh-CN">项目</span><span lang="ja">プロジェクト</span><span lang="en">Projects</span><span lang="vi">Dự án</span></a>
+      <a href="cv.html"><span lang="zh-CN">简历</span><span lang="ja">履歴書</span><span lang="en">CV</span><span lang="vi">CV</span></a>
+      <a href="about.html"><span lang="zh-CN">关于我</span><span lang="ja">プロフィール</span><span lang="en">About</span><span lang="vi">Giới thiệu</span></a>
+    </div>
+    <div class="langbar" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">English</button>
+      <button type="button" data-set-lang="ja">日本語</button>
+      <button type="button" data-set-lang="vi">Tiếng Việt</button>
+      <button type="button" data-set-lang="zh">中文</button>
+    </div>
+  </nav>
+
+  <header class="pagehead">
+    <h1><span lang="zh-CN">项目</span><span lang="ja">プロジェクト</span><span lang="en">Projects</span><span lang="vi">Dự án</span></h1>
+    <p class="lead" lang="zh-CN">研究项目、开源工具与实践项目。</p>
+    <p class="lead" lang="ja">研究プロジェクト、オープンソースツール、実務プロジェクト。</p>
+    <p class="lead" lang="en">Research projects, open-source tools and applied work.</p><p class="lead" lang="vi">Dự án nghiên cứu, công cụ mã nguồn mở và dự án ứng dụng.</p>
+    <div class="horizon" aria-hidden="true"><div class="sun"></div></div>
+  </header>
+
+  <main>
+    <!-- ✏️ 每个 <article class="proj"> 是一个项目。截图放进 assets/img/，
+         再把 <div class="ph">…</div> 换成 <img src="assets/img/xxx.png" alt="项目截图"> -->
+
+    <!-- ✏️ 博士研究：实验与成果、相关论文待补充 -->
+    <article class="proj" id="llm-avatar">
+      <div>
+        <div class="shot"><img src="assets/img/llm-avatar.svg" alt="" width="800" height="600"></div>
+        <p class="shot-note"><span lang="zh-CN">示意图：大语言模型根据教学内容的知识图谱与教学方法，驱动虚拟形象的动作、表情与讲话；学习者可通过语音或文字互动。</span><span lang="ja">イメージ図：大規模言語モデルが知識グラフと教授法に基づき、アバターの動作・表情・発話を制御。学習者は音声またはテキストで対話。</span><span lang="en">Illustration: an LLM drives the avatar’s gestures, expressions and speech from a knowledge graph and a teaching plan; learners interact by voice or text.</span><span lang="vi">Hình minh họa: mô hình ngôn ngữ lớn điều khiển cử chỉ, biểu cảm và lời nói của nhân vật ảo dựa trên đồ thị tri thức và phương pháp giảng dạy; người học tương tác bằng giọng nói hoặc văn bản.</span></p>
+      </div>
+      <div>
+        <h2><span lang="zh-CN">大语言模型驱动的虚拟形象远程教学</span><span lang="ja">大規模言語モデルで動くアバターによる遠隔教育</span><span lang="en">LLM-Driven Avatars for Remote Education</span><span lang="vi">Nhân vật ảo vận hành bằng LLM cho giáo dục từ xa</span></h2>
+        <p class="meta"><span><span lang="zh-CN">2023 – 至今</span><span lang="ja">2023 – 現在</span><span lang="en">2023 – present</span><span lang="vi">2023 – nay</span></span><span><span lang="zh-CN">博士研究，JAIST</span><span lang="ja">博士研究、JAIST</span><span lang="en">Doctoral research, JAIST</span><span lang="vi">Nghiên cứu tiến sĩ, JAIST</span></span></p>
+        <p lang="zh-CN">传统的虚拟形象需要真人在后台操控，表情、动作与说话习惯均依赖人工模仿。本研究以大语言模型控制虚拟形象，构建动画教学代理（animated pedagogical agent），由模型决定角色的动作、表情与讲话内容。</p>
+        <p lang="ja">従来のアバターは、人が裏で操作し、表情や動作、話し方まで演じる必要がありました。本研究では、大規模言語モデルによってアバターを制御するアニメーション教育エージェント（animated pedagogical agent）を構築し、動作、表情、発話内容をモデルが決定します。</p>
+        <p lang="en">Conventional avatars require a human operator to perform every expression, gesture and speech pattern. This research instead uses a large language model to control the avatar as an animated pedagogical agent, with the model determining its gestures, expressions and speech.</p><p lang="vi">Nhân vật ảo truyền thống cần một người điều khiển thể hiện mọi biểu cảm, cử chỉ và cách nói. Nghiên cứu này thay vào đó sử dụng mô hình ngôn ngữ lớn để điều khiển nhân vật ảo như một tác tử sư phạm hoạt hình (animated pedagogical agent), trong đó mô hình quyết định cử chỉ, biểu cảm và lời nói của nhân vật.</p>
+        <p lang="zh-CN">系统提供 2D 与 3D 两类虚拟形象，用户可从预设角色中选择，也可通过文字描述生成个性化角色。学习者可以通过语音或文字与代理交流，代理承担授课、答疑与学习陪伴等功能。研究中对多种可本地部署的大语言模型进行了横向评测，目前采用 Qwen4-35B-A3B，虚拟形象基于 Live2D 实现。</p>
+        <p lang="ja">アバターは 2D と 3D に対応し、プリセットからの選択に加え、テキストによる説明から個別のキャラクターを生成することもできます。学習者は音声またはテキストで対話でき、エージェントは授業、質問対応、学習支援を担います。ローカル環境で動作する多数の大規模言語モデルを比較評価し、現在は Qwen4-35B-A3B を採用、アバターは Live2D で実装しています。</p>
+        <p lang="en">The system supports both 2D and 3D avatars, which users can choose from presets or generate from a text description. Learners interact by voice or text, and the agent provides instruction, answers questions and acts as a study companion. A wide range of locally deployable LLMs was benchmarked; the current system uses Qwen4-35B-A3B, with avatars implemented in Live2D.</p><p lang="vi">Hệ thống hỗ trợ cả nhân vật ảo 2D và 3D; người dùng có thể chọn từ các mẫu có sẵn hoặc tạo nhân vật từ mô tả bằng văn bản. Người học tương tác bằng giọng nói hoặc văn bản, và tác tử đảm nhận việc giảng dạy, giải đáp thắc mắc và đồng hành trong học tập. Nhiều mô hình ngôn ngữ lớn có thể triển khai cục bộ đã được đánh giá so sánh; hệ thống hiện sử dụng Qwen4-35B-A3B, với nhân vật ảo được xây dựng bằng Live2D.</p>
+        <p lang="zh-CN">本研究的原创点在于从两个维度刻画教师的教学：一是内容维度，这节课讲哪些知识点，它们构成怎样的知识图谱；二是教学方法维度，老师用怎样的教学动作和思路，把知识图谱里的点串起来，组织成一节课。两个维度合在一起，就构成了这位老师的教学风格。</p>
+        <p lang="ja">研究の独自性は、教師の授業を二つの次元に分けて捉える点にあります。一つは内容の次元で、授業でどの知識項目を扱い、それらがどんな知識グラフを成しているか。もう一つは教授法の次元で、教師がどんな教授行動や考え方で知識グラフの項目をつなぎ、一つの授業に組み立てるか。この二つが合わさって、その教師の授業スタイルになります。</p>
+        <p lang="en">The original contribution of this research is a framework that describes a teacher’s teaching along two dimensions. The first is content: which concepts a lesson covers and the knowledge graph they form. The second is pedagogy: the teaching moves and reasoning a teacher uses to connect points in that graph and build them into a lesson. Together, the two make up that teacher’s teaching style.</p><p lang="vi">Đóng góp nguyên bản của nghiên cứu là một khung lý thuyết mô tả việc giảng dạy của giáo viên theo hai chiều. Chiều thứ nhất là nội dung: bài giảng bao gồm những khái niệm nào và chúng tạo thành đồ thị tri thức ra sao. Chiều thứ hai là phương pháp sư phạm: những hành vi giảng dạy và lập luận mà giáo viên sử dụng để kết nối các điểm trong đồ thị đó thành một bài giảng. Hai chiều này kết hợp lại tạo nên phong cách giảng dạy của giáo viên.</p>
+        <p lang="zh-CN">从教学内容的抽取、生成、分析到检测，整个研究都建立在大语言模型之上。</p>
+        <p lang="zh-CN">本研究的核心问题是：由大语言模型驱动的虚拟形象能提供更个性化的教学，这能否真正提升学生的参与度和学习效率？如果答案是肯定的，它就可以成为教育资源匮乏地区的有效补充，在一定程度上缩小由贫富差距带来的教育不公平。</p>
+        <p lang="ja">教材内容の抽出、生成、分析、検出まで、研究全体を大規模言語モデルの上に組み立てています。</p>
+        <p lang="ja">中心となる問いは、大規模言語モデルで動くアバターが提供する、より個別化された授業が、学生のエンゲージメントと学習効率を本当に高めるかどうかです。もしそうなら、教育資源の乏しい地域での有効な補完手段となり、経済格差から生まれる教育の不平等をある程度埋められるはずです。</p>
+        <p lang="en">The whole pipeline, from extracting and generating teaching content to analyzing and detecting it, is built on large language models.</p><p lang="vi">Toàn bộ quy trình, từ trích xuất và tạo nội dung giảng dạy đến phân tích và phát hiện, đều được xây dựng trên mô hình ngôn ngữ lớn.</p>
+        <p lang="en">The core question: an LLM-driven avatar can offer far more personalized teaching, but does that actually raise students’ engagement and learning efficiency? If it does, it could become an effective supplement in places with few educational resources, and help close some of the gap in education that comes from the gap in wealth.</p><p lang="vi">Câu hỏi cốt lõi: nhân vật ảo vận hành bằng mô hình ngôn ngữ lớn có thể mang lại việc giảng dạy cá nhân hóa hơn nhiều, nhưng liệu điều đó có thực sự nâng cao mức độ tham gia và hiệu quả học tập của học sinh? Nếu có, nó có thể trở thành nguồn bổ sung hiệu quả ở những nơi thiếu nguồn lực giáo dục, góp phần thu hẹp khoảng cách giáo dục bắt nguồn từ khoảng cách giàu nghèo.</p>
+        <p lang="zh-CN">相关论文：<i>From scales to features: a systematic review of operationalizing teaching style for the AI era</i>，KSE 2026。</p>
+        <p lang="ja">関連論文：<i>From scales to features: a systematic review of operationalizing teaching style for the AI era</i>、KSE 2026</p>
+        <p lang="en">Related paper: <i>From scales to features: a systematic review of operationalizing teaching style for the AI era</i>, KSE 2026.</p><p lang="vi">Bài báo liên quan: <i>From scales to features: a systematic review of operationalizing teaching style for the AI era</i>, KSE 2026.</p>
+        <p class="stack"><span lang="zh-CN">Qwen4-35B-A3B、Live2D、微调与本地部署、PyTorch、自建数据集、知识图谱、自建 4× RTX 3090 服务器</span><span lang="ja">Qwen4-35B-A3B、Live2D、ファインチューニングとローカル運用、PyTorch、独自データセット、知識グラフ、自作 RTX 3090 ×4 サーバー</span><span lang="en">Qwen4-35B-A3B, Live2D, fine-tuning and local deployment, PyTorch, custom datasets, knowledge graphs, self-built 4× RTX 3090 server</span><span lang="vi">Qwen4-35B-A3B, Live2D, tinh chỉnh và triển khai cục bộ, PyTorch, bộ dữ liệu tự xây dựng, đồ thị tri thức, máy chủ 4× RTX 3090 tự lắp ráp</span></p>
+      </div>
+    </article>
+
+
+    <!-- 博士研究的配套工具（GitHub）。✏️ OutlineForge 的说明待补充 -->
+    <section class="block tools" id="tools">
+      <h2><span lang="zh-CN">研究工具</span><span lang="ja">研究用ツール</span><span lang="en">Research tools</span><span lang="vi">Công cụ nghiên cứu</span></h2>
+      <p class="muted" lang="zh-CN">为博士研究自己开发的几个工具，都开源在 GitHub 上。</p>
+      <p class="muted" lang="ja">博士研究のために自作したツールで、GitHub で公開しています。</p>
+      <p class="muted" lang="en">Tools I built for my doctoral research, all open source on GitHub.</p><p class="muted" lang="vi">Các công cụ tôi phát triển cho nghiên cứu tiến sĩ, tất cả đều mã nguồn mở trên GitHub.</p>
+      <ul class="featured">
+        <li id="teachinganalyzer">
+          <h3><a href="https://github.com/Shinonome-Laboratory/TeachingAnalyzer">TeachingAnalyzer</a></h3>
+          <p lang="zh-CN">分析一位老师的授课：内容是怎样组织的，教学动作又是怎样组织的。对应博士研究中教学风格的两个维度。</p>
+          <p lang="ja">教師の授業を分析し、内容がどう構成され、教授行動がどう組み立てられているかを明らかにします。博士研究の授業スタイルの二つの次元に対応。</p>
+          <p lang="en">Analyzes a teacher’s lessons: how the content is organized and how the teaching moves are put together. It maps onto the two dimensions of teaching style in my PhD.</p><p lang="vi">Phân tích bài giảng của giáo viên: nội dung được tổ chức như thế nào và các hành vi giảng dạy được sắp xếp ra sao. Công cụ tương ứng với hai chiều của phong cách giảng dạy trong nghiên cứu tiến sĩ của tôi.</p>
+        </li>
+        <li id="learningstyletest">
+          <h3><a href="https://github.com/Shinonome-Laboratory/LearningStyleTest">LearningStyleTest</a></h3>
+          <p lang="zh-CN">测量学生的学习风格，为个性化教学提供依据。</p>
+          <p lang="ja">学生の学習スタイルを測定し、個別化された授業の手がかりにします。</p>
+          <p lang="en">Measures a student’s learning style, as a basis for personalized teaching.</p><p lang="vi">Đo lường phong cách học tập của học sinh, làm cơ sở cho việc giảng dạy cá nhân hóa.</p>
+        </li>
+        <li id="corpusforge">
+          <h3><a href="https://github.com/Shinonome-Laboratory/CorpusForge">CorpusForge</a></h3>
+          <p lang="zh-CN">把教学视频转成文字，整理成可用于训练和分析的语料数据集。</p>
+          <p lang="ja">授業動画を文字に起こし、学習や分析に使えるコーパスデータセットに整えます。</p>
+          <p lang="en">Turns lecture videos into text and shapes it into corpus datasets for training and analysis.</p><p lang="vi">Chuyển video bài giảng thành văn bản và xây dựng thành bộ dữ liệu ngữ liệu phục vụ huấn luyện và phân tích.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- AI 作业批改 -->
+    <article class="proj" id="grading-agent">
+      <div>
+        <div class="shot"><img src="assets/img/grading-agent.svg" alt="" width="800" height="600"></div>
+        <p class="shot-note"><span lang="zh-CN">示意图：左为学生作业的自动批改与评分，右为 AI 生成的评分维度与修改建议。</span><span lang="ja">イメージ図：左は課題の自動採点とスコア、右は AI による評価項目と改善コメント。</span><span lang="en">Illustration: automatic marking and scoring on the left; AI-generated rubric scores and revision feedback on the right.</span><span lang="vi">Hình minh họa: bên trái là chấm điểm tự động bài tập; bên phải là điểm theo tiêu chí và góp ý chỉnh sửa do AI tạo ra.</span></p>
+      </div>
+      <div>
+        <h2><span lang="zh-CN">AI 作业批改 Agent</span><span lang="ja">AI 課題採点エージェント</span><span lang="en">AI Homework-Grading Agent</span><span lang="vi">Tác tử AI chấm bài tập</span></h2>
+        <p class="meta"><span>2023 – 2026</span><span><span lang="zh-CN">上海有良先端教育科技，为合作中学开发</span><span lang="ja">上海有良先端教育科技、提携中学校向け</span><span lang="en">Shanghai Youliang Xianduan Education Technology, for a partner middle school</span><span lang="vi">Shanghai Youliang Xianduan Education Technology, cho một trường trung học đối tác</span></span></p>
+        <p lang="zh-CN">在为一所合作中学提供 AI 课程期间，教师反映作业批改耗时较多。为此，我开发了基于 AI agent 的作业批改系统，覆盖英语和语文两科：选择题、填空题、完形填空可以自动批改，英语作文和语文作文则会给出批改意见和修改建议。系统投入使用后，显著减轻了教师的工作负担。</p>
+        <p lang="ja">ある中学校に AI 講座を提供していた際、先生方から課題の採点に時間がかかりすぎるという声がありました。そこで AI エージェントによる課題採点システムを開発し、繰り返しの採点作業から先生方を解放しました。対象は英語と国語（中国語）の2教科で、選択問題、穴埋め問題、クローズテストは自動採点し、英作文と国語の作文には添削コメントと改善案を返します。導入後、先生方の負担は大きく減りました。</p>
+        <p lang="en">While delivering an AI course at a partner middle school, I learned that grading was consuming a large share of teachers’ time. I developed an AI agent system that grades assignments and reduces repetitive marking work. It covers English and Chinese: multiple-choice, fill-in-the-blank and cloze questions are graded automatically, and English and Chinese essays get feedback and suggested revisions. In use, it substantially reduced teachers’ workload.</p><p lang="vi">Trong quá trình giảng dạy khóa học AI tại một trường trung học đối tác, tôi nhận thấy việc chấm bài chiếm nhiều thời gian của giáo viên. Tôi đã phát triển một hệ thống tác tử AI chấm bài tập, giảm bớt khối lượng chấm bài lặp đi lặp lại. Hệ thống bao gồm môn tiếng Anh và ngữ văn (tiếng Trung): câu hỏi trắc nghiệm, điền vào chỗ trống và điền từ vào đoạn văn được chấm tự động, còn bài luận tiếng Anh và tiếng Trung được nhận xét và gợi ý chỉnh sửa. Khi đưa vào sử dụng, hệ thống đã giảm đáng kể khối lượng công việc của giáo viên.</p>
+        <p class="stack">Qwen2.5, Ollama, FastAPI, React, AI agent</p>
+      </div>
+    </article>
+
+    <!-- ✏️ 硕士研究：实验方法、参与人数、论文题目待补充 -->
+    <article class="proj" id="vtuber-education">
+      <div>
+        <div class="shot"><img src="assets/img/vtuber-education.svg" alt="" width="800" height="600"></div>
+        <p class="shot-note"><span lang="zh-CN">示意图：教师以虚拟形象进行远程授课，学习者可选择自己喜欢的角色。</span><span lang="ja">イメージ図：教員がアバターの姿で遠隔授業を行い、学習者は好みのキャラクターを選択できる。</span><span lang="en">Illustration: the teacher presents remotely as an avatar, and learners can choose the character they prefer.</span><span lang="vi">Hình minh họa: giáo viên giảng dạy từ xa dưới hình dạng nhân vật ảo, người học có thể chọn nhân vật yêu thích.</span></p>
+      </div>
+      <div>
+        <h2><span lang="zh-CN">虚拟形象在远程教育中的应用</span><span lang="ja">遠隔教育へのバーチャルアバターの応用</span><span lang="en">Virtual Avatars in Remote Education</span><span lang="vi">Nhân vật ảo trong giáo dục từ xa</span></h2>
+        <p class="meta"><span>2020 – 2023</span><span><span lang="zh-CN">硕士研究，JAIST</span><span lang="ja">修士研究、JAIST</span><span lang="en">Master’s research, JAIST</span><span lang="vi">Nghiên cứu thạc sĩ, JAIST</span></span></p>
+        <p lang="zh-CN">新冠疫情期间，远程教学成为常态，但线上课程普遍面临学习者参与度不足的问题。本研究将 VTuber 式虚拟形象引入远程教学，由教师以虚拟形象进行授课。</p>
+        <p lang="ja">コロナ禍で遠隔授業が一般化する一方、オンライン授業では学習者のエンゲージメントの低下が課題となっていました。本研究では、VTuber 型のバーチャルアバターを遠隔授業に導入し、教員がアバターの姿で授業を行う形式を検討しました。</p>
+        <p lang="en">The pandemic made remote teaching the norm, but online classes commonly struggle with low learner engagement. This research introduced VTuber-style virtual avatars into remote teaching, with the teacher presenting lessons as an avatar.</p><p lang="vi">Đại dịch khiến giảng dạy từ xa trở thành điều bình thường, nhưng các lớp học trực tuyến thường gặp vấn đề người học ít tham gia. Nghiên cứu này đưa nhân vật ảo theo phong cách VTuber vào giảng dạy từ xa, trong đó giáo viên trình bày bài giảng dưới hình dạng nhân vật ảo.</p>
+        <p lang="zh-CN">本研究为验证性研究，考察虚拟形象授课对学习者参与度、学习效率与学习效果的影响。结果表明，虚拟形象授课，尤其是由学习者自主选择偏好的角色时，能够提升学习效果与学习动机。该结论为后续博士研究奠定了理论基础。</p>
+        <p lang="ja">アバターが学習者のエンゲージメント、学習効率、学習成果を高めるかどうかを検証しました。その結果、アバターによる授業、特に学習者が好みのキャラクターを自ら選択した場合に、学習成果と学習意欲が向上することが示されました。この知見が博士研究の理論的基盤となっています。</p>
+        <p lang="en">It was an empirical study of whether avatars improve learners’ engagement, learning efficiency and learning outcomes. The results showed that avatar-led teaching, particularly when learners chose a character they preferred, improved both learning outcomes and motivation. This finding laid the theoretical foundation for my doctoral research.</p><p lang="vi">Đây là một nghiên cứu thực nghiệm nhằm kiểm chứng liệu nhân vật ảo có cải thiện mức độ tham gia, hiệu quả học tập và kết quả học tập của người học hay không. Kết quả cho thấy giảng dạy bằng nhân vật ảo, đặc biệt khi người học được tự chọn nhân vật yêu thích, giúp cải thiện cả kết quả học tập lẫn động lực học tập. Phát hiện này đặt nền tảng lý thuyết cho nghiên cứu tiến sĩ của tôi.</p>
+        <p class="stack"><span lang="zh-CN">VTuber 虚拟形象、远程教育、实验研究</span><span lang="ja">VTuber アバター、遠隔教育、実証研究</span><span lang="en">VTuber avatars, remote education, empirical study</span><span lang="vi">Nhân vật ảo VTuber, giáo dục từ xa, nghiên cứu thực nghiệm</span></p>
+      </div>
+    </article>
+
+    <!-- 本科毕业设计 -->
+    <article class="proj" id="rfid-campus">
+      <div>
+        <div class="shot"><img src="assets/img/rfid-campus.svg" alt="" width="800" height="600"></div>
+        <p class="shot-note"><span lang="zh-CN">示意图：校园各处读卡器的刷卡记录汇总为学生的活动轨迹，并生成时长统计与异常预警。</span><span lang="ja">イメージ図：学内各所のカードリーダーの記録から行動軌跡を再構成し、時間の集計と異常アラートを生成。</span><span lang="en">Illustration: card-reader records from around campus are combined into a student’s movement trail, with time statistics and alerts.</span><span lang="vi">Hình minh họa: bản ghi từ các đầu đọc thẻ trong khuôn viên được tổng hợp thành lộ trình di chuyển của sinh viên, kèm thống kê thời gian và cảnh báo.</span></p>
+      </div>
+      <div>
+        <h2><span lang="zh-CN">RFID 智慧校园信息管理系统</span><span lang="ja">RFID スマートキャンパス情報管理システム</span><span lang="en">RFID Smart Campus Information System</span><span lang="vi">Hệ thống thông tin khuôn viên thông minh RFID</span></h2>
+        <p class="meta"><span>2017 – 2018</span><span><span lang="zh-CN">本科毕业设计</span><span lang="ja">学部卒業研究</span><span lang="en">Undergraduate thesis project</span><span lang="vi">Đồ án tốt nghiệp đại học</span></span></p>
+        <p lang="zh-CN">学生每天刷卡进出宿舍、图书馆、自习室和运动场，这些记录蕴含着丰富的行为信息。本系统利用 RFID 学生卡与分布在校园各处的读卡器，汇总分散的刷卡记录，还原每位学生的活动轨迹。</p>
+        <p lang="ja">学生は寮、図書館、自習室、運動場に出入りするたびに学生証をかざしており、その記録には豊富な行動情報が含まれています。本システムは、RFID 学生証と学内各所のリーダーの記録を集約し、学生一人ひとりの行動軌跡を再構成します。</p>
+        <p lang="en">Students tap their cards to enter dormitories, the library, study rooms and sports facilities, and these records carry rich behavioral information. Using RFID student cards and readers across the campus, the system aggregates scattered records to reconstruct each student’s movements.</p><p lang="vi">Sinh viên quẹt thẻ khi vào ký túc xá, thư viện, phòng tự học và khu thể thao, và những bản ghi này chứa đựng nhiều thông tin về hành vi. Sử dụng thẻ sinh viên RFID và đầu đọc đặt khắp khuôn viên, hệ thống tổng hợp các bản ghi rời rạc để tái hiện lộ trình di chuyển của từng sinh viên.</p>
+        <p lang="zh-CN">系统统计每天的运动、阅读和自习时长以及消费习惯，形成学生画像；也会在异常时预警：长时间没有任何刷卡记录时提示可能失联，过了宿舍门禁时间仍未返校时发出风险提醒。</p>
+        <p lang="ja">毎日の運動・読書・自習時間や消費傾向を集計して学生像を描くほか、異常時のアラートも備えています。長時間どこにも記録がなければ所在不明の可能性を知らせ、寮の門限を過ぎても戻っていなければリスクとして通知します。</p>
+        <p lang="en">It tracks daily time spent exercising, reading and studying, along with spending habits, to build a profile of each student. It also raises alerts: a possible missing-student warning when someone has not tapped in anywhere for a long time, and a risk alert when a student is not back before the dorm curfew.</p><p lang="vi">Hệ thống thống kê thời gian tập thể dục, đọc sách và tự học hằng ngày cùng thói quen chi tiêu để xây dựng hồ sơ của từng sinh viên. Hệ thống cũng đưa ra cảnh báo: cảnh báo khả năng mất liên lạc khi một sinh viên không có bản ghi quẹt thẻ trong thời gian dài, và cảnh báo rủi ro khi sinh viên chưa về trước giờ đóng cửa ký túc xá.</p>
+        <p class="stack">RFID, MySQL, C#</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="sitefoot">
+    <ul>
+      <li><a href="https://github.com/Shinonome-Laboratory">GitHub</a></li>
+    </ul>
+    <span>© 2026 <span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></span>
+  </footer>
+</div>
+</body>
+</html>

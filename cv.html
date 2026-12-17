@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en"
+      data-title-zh="简历 | 董奕成"
+      data-title-ja="履歴書 | 董奕成"
+      data-title-en="CV | Yicheng Dong"
+      data-title-vi="CV | Yicheng Dong">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV | Yicheng Dong</title>
+<meta name="claude:search" content="A multilingual personal website in English, Japanese, Vietnamese and Chinese with home, about, projects and CV tabs. Visitors switch language in the top bar and read a life story, research projects and a printable one-page resume. Calm blue-grey design with a dawn horizon line and rising sun.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<div class="page">
+
+  <nav class="topbar" aria-label="Site">
+    <a class="brand" href="index.html"><span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></a>
+    <div class="tabs">
+      <a href="index.html"><span lang="zh-CN">首页</span><span lang="ja">ホーム</span><span lang="en">Home</span><span lang="vi">Trang chủ</span></a>
+      <a href="projects.html"><span lang="zh-CN">项目</span><span lang="ja">プロジェクト</span><span lang="en">Projects</span><span lang="vi">Dự án</span></a>
+      <a href="cv.html" aria-current="page"><span lang="zh-CN">简历</span><span lang="ja">履歴書</span><span lang="en">CV</span><span lang="vi">CV</span></a>
+      <a href="about.html"><span lang="zh-CN">关于我</span><span lang="ja">プロフィール</span><span lang="en">About</span><span lang="vi">Giới thiệu</span></a>
+    </div>
+    <div class="langbar" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">English</button>
+      <button type="button" data-set-lang="ja">日本語</button>
+      <button type="button" data-set-lang="vi">Tiếng Việt</button>
+      <button type="button" data-set-lang="zh">中文</button>
+    </div>
+  </nav>
+
+  <!-- ✏️ 这一页是一页纸简历，「下载 PDF」会把它打印成 A4（导航和页脚不会打印） -->
+  <header class="pagehead">
+    <h1><span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></h1>
+    <p class="lead" lang="zh-CN">JAIST 博士在读，研究大语言模型驱动的教学虚拟形象</p>
+    <p class="lead" lang="ja">JAIST 博士後期課程在籍。大規模言語モデルで動く教育用アバターを研究</p>
+    <p class="lead" lang="en">PhD candidate at JAIST researching LLM-driven teaching avatars</p><p class="lead" lang="vi">Nghiên cứu sinh tiến sĩ tại JAIST, nghiên cứu nhân vật ảo giảng dạy vận hành bằng LLM</p>
+    <img class="cv-photo" src="assets/img/me.jpg" alt="" width="640" height="787">
+    <div class="horizon" aria-hidden="true"><div class="sun"></div></div>
+    <ul class="cv-contact">
+      <li class="print-only" id="cv-email"></li>
+      <li><a href="https://github.com/Shinonome-Laboratory">github.com/Shinonome-Laboratory</a></li>
+      <li><span lang="zh-CN">石川，日本</span><span lang="ja">石川県、日本</span><span lang="en">Ishikawa, Japan</span><span lang="vi">Ishikawa, Nhật Bản</span></li>
+    </ul>
+    <div class="cv-actions">
+      <button class="btn" type="button" onclick="window.print()"><span lang="zh-CN">下载 PDF 版</span><span lang="ja">PDF をダウンロード</span><span lang="en">Download PDF</span><span lang="vi">Tải PDF</span></button>
+    </div>
+  </header>
+
+  <div class="cv-grid">
+    <aside>
+      <section class="cv-summary">
+        <h2><span lang="zh-CN">概要</span><span lang="ja">概要</span><span lang="en">Summary</span><span lang="vi">Tóm tắt</span></h2>
+        <p lang="zh-CN">具备信息管理学科背景与企业一线运营经验，现于 JAIST 攻读博士学位，研究方向为大语言模型驱动的教学虚拟形象。专长于大语言模型的微调与本地部署、AI 基础设施搭建及数据<span class="nw">库系统开发。</span></p>
+        <p lang="ja">情報管理の学術的背景と企業での現場運営経験を持ち、現在は JAIST 博士後期課程にて大規模言語モデルで動く教育用アバターを研究。大規模言語モデルのファインチューニングとローカル運用、AI インフラの構築、データベースシステム開発を専門とする。</p>
+        <p lang="en">Background in information management with front-line operational experience in industry. PhD candidate at JAIST researching LLM-driven teaching avatars. Specializes in LLM fine-tuning and local deployment, AI infrastructure and database systems development.</p><p lang="vi">Có nền tảng về quản lý thông tin và kinh nghiệm vận hành thực tế tại doanh nghiệp. Hiện là nghiên cứu sinh tiến sĩ tại JAIST, nghiên cứu nhân vật ảo giảng dạy vận hành bằng LLM. Chuyên về tinh chỉnh và triển khai cục bộ mô hình ngôn ngữ lớn, hạ tầng AI và phát triển hệ thống cơ sở dữ liệu.</p>
+      </section>
+
+      <section class="cv-skills">
+        <h2><span lang="zh-CN">技能</span><span lang="ja">スキル</span><span lang="en">Skills</span><span lang="vi">Kỹ năng</span></h2>
+        <ul class="skills">
+          <li><strong><span lang="zh-CN">大语言模型</span><span lang="ja">大規模言語モデル</span><span lang="en">Large language models</span><span lang="vi">Mô hình ngôn ngữ lớn</span></strong>
+            <span lang="zh-CN">模型微调（PyTorch）、本地化部署与推理优化、模型选型与评测、训练数据集构建</span><span lang="ja">ファインチューニング（PyTorch）、ローカル環境へのデプロイと推論最適化、モデル選定・評価、学習データ<span class="nw"><span class="nw">セット構築</span></span></span><span lang="en">Fine-tuning (PyTorch), local deployment and inference optimization, model selection and benchmarking, training data curation</span><span lang="vi">Tinh chỉnh (PyTorch), triển khai cục bộ và tối ưu hóa suy luận, lựa chọn và đánh giá mô hình, xây dựng dữ liệu huấn luyện</span></li>
+          <li><strong><span lang="zh-CN">AI 基础设施</span><span lang="ja">AI インフラ</span><span lang="en">AI infrastructure</span><span lang="vi">Hạ tầng AI</span></strong>
+            <span lang="zh-CN">多 GPU 训练服务器搭建与运维、GPU 互联与 AI 网络（NCP-AIN）</span><span lang="ja">マルチ GPU 学習サーバーの構築・運用、GPU インターコネクトと AI ネットワーク（NCP-AIN）</span><span lang="en">Multi-GPU training server build and operations; GPU interconnect and AI networking (NCP-AIN)</span><span lang="vi">Xây dựng và vận hành máy chủ huấn luyện đa GPU; kết nối GPU và mạng AI (NCP-AIN)</span></li>
+          <li><strong><span lang="zh-CN">软件开发</span><span lang="ja">ソフトウェア開発</span><span lang="en">Software development</span><span lang="vi">Phát triển phần mềm</span></strong>
+            <span lang="zh-CN">Python、SQL、C++、C#；FastAPI；AI agent 与 R<span class="nw"><span class="nw">AG 开发</span></span></span><span lang="ja">Python、SQL、C++、C#、FastAPI、AI エージェント・<span class="nw">RAG 開発</span></span><span lang="en">Python, SQL, C++, C#; FastAPI; AI agent and RAG development</span><span lang="vi">Python, SQL, C++, C#; FastAPI; phát triển AI agent và RAG</span></li>
+          <li><strong><span lang="zh-CN">数据管理</span><span lang="ja">データ管理</span><span lang="en">Data management</span><span lang="vi">Quản lý dữ liệu</span></strong>
+            <span lang="zh-CN">MySQL 数据库设计、<span class="nw">开发与管理</span></span><span lang="ja">MySQL によるデータベース設計・開発・運用</span><span lang="en">MySQL database design, development and administration</span><span lang="vi">Thiết kế, phát triển và quản trị cơ sở dữ liệu MySQL</span></li>
+          <li><strong><span lang="zh-CN">研究方法</span><span lang="ja">研究手法</span><span lang="en">Research methods</span><span lang="vi">Phương pháp nghiên cứu</span></strong>
+            <span lang="zh-CN">教育实验设计、实证研究与效果评估、系统综述</span><span lang="ja">教育実験の設計、実証研究と効果検証、システマティッ<span class="nw"><span class="nw">クレビュー</span></span></span><span lang="en">Educational experiment design, empirical evaluation, systematic review</span><span lang="vi">Thiết kế thực nghiệm giáo dục, đánh giá thực nghiệm, tổng quan hệ thống</span></li>
+          <li><strong><span lang="zh-CN">工具与平台</span><span lang="ja">ツール・環境</span><span lang="en">Tools</span><span lang="vi">Công cụ</span></strong>
+            <span lang="zh-CN">Ollama、Live2D、Git、Docker、LaTeX</span><span lang="ja">Ollama、Live2D、Git、Docker、LaTeX</span><span lang="en">Ollama, Live2D, Git, Docker, LaTeX</span><span lang="vi">Ollama, Live2D, Git, Docker, LaTeX</span></li>
+        </ul>
+      </section>
+
+      <section class="cv-lang">
+        <h2><span lang="zh-CN">语言</span><span lang="ja">言語</span><span lang="en">Languages</span><span lang="vi">Ngôn ngữ</span></h2>
+        <ul class="skills">
+          <li><strong><span lang="zh-CN">中文</span><span lang="ja">中国語</span><span lang="en">Chinese</span><span lang="vi">Tiếng Trung</span></strong>
+            <span lang="zh-CN">母语</span><span lang="ja">母語</span><span lang="en">Native</span><span lang="vi">Bản ngữ</span></li>
+          <li><strong><span lang="zh-CN">日语</span><span lang="ja">日本語</span><span lang="en">Japanese</span><span lang="vi">Tiếng Nhật</span></strong><span>JLPT N2</span></li>
+          <li><strong><span lang="zh-CN">英语</span><span lang="ja">英語</span><span lang="en">English</span><span lang="vi">Tiếng Anh</span></strong><span>TOEIC 720</span></li>
+        </ul>
+      </section>
+
+      <!-- 证书 -->
+      <section class="cv-cert">
+        <h2><span lang="zh-CN">证书</span><span lang="ja">資格</span><span lang="en">Certifications</span><span lang="vi">Chứng chỉ</span></h2>
+        <ul class="skills">
+          <li><strong>NVIDIA-Certified Professional: AI Networking</strong><span>NCP-AIN</span></li>
+          <li><strong>Apple Teacher</strong><span lang="zh-CN">Apple 官方教师认证</span><span lang="ja">Apple 公式の教員向け認定</span><span lang="en">Apple’s official educator recognition</span><span lang="vi">Chứng nhận chính thức dành cho giáo viên của Apple</span></li>
+          <li><strong><span lang="zh-CN">备考中</span><span lang="ja">取得に向けて学習中</span><span lang="en">In progress</span><span lang="vi">Đang ôn thi</span></strong><span>Cisco CCNA, CCNP</span></li>
+        </ul>
+      </section>
+    </aside>
+
+    <main>
+      <!-- ✏️ 经历：最新的放最上面。复制一个 <li> … </li> 就能加一条 -->
+      <section class="cv-exp">
+        <h2><span lang="zh-CN">经历</span><span lang="ja">経歴</span><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></h2>
+        <ol class="timeline">
+                    <!-- 在线教育公司（英文名为拼音，如有官方英文名请替换） -->
+          <li>
+            <div class="when"><span lang="zh-CN">2023.09 – 2026.09（远程兼职）</span><span lang="ja">2023年9月 – 2026年9月（リモート・兼業）</span><span lang="en">Sep 2023 – Sep 2026 (remote, part-time)</span><span lang="vi">09/2023 – 09/2026 (từ xa, bán thời gian)</span></div>
+            <h3><span lang="zh-CN">AI 工程师 <span class="org">上海有良先端教育科技有限公司</span></span><span lang="ja">AI エンジニア <span class="org">上海有良先端教育科技有限公司（オンライン教育）</span></span><span lang="en">AI Engineer <span class="org">Shanghai Youliang Xianduan Education Technology Co., Ltd. (online education)</span></span><span lang="vi">Kỹ sư AI <span class="org">Shanghai Youliang Xianduan Education Technology Co., Ltd. (giáo dục trực tuyến)</span></span></h3>
+            <ul lang="zh-CN">
+              <li>设计 AI 相关课程并在线授课：一对一教授 30 余名学生，并为若干企业的员工提供 AI 应用培训，讲解如何使用 AI 以及注意事项。</li>
+              <li class="np" data-g="ai-sales">参与售前与售后：向学生和企业客户介绍服务，跟踪教学质量，解决客户的部署问题。</li>
+              <li>按需开发 AI agent 项目。例如为一所合作中学开发英语、语文作业的 AI 批改系统，覆盖客观题和作文批改，显著减轻了教师的工作量。</li>
+              <li>按需开发本地 RAG 知识库项目。例如为一家合作制造企业构建基于 SOP 流程、设备硬件知识与操作规程的 RAG 问答知识库，供管理人员和一线作业人员<span class="nw">查询与学习。</span></li>
+            </ul>
+            <ul lang="ja">
+              <li>AI 関連講座を設計し、オンラインで授業を担当。30名以上の学生に個別指導を行い、複数企業の企業研修で社員に AI の使い方と注意点を指導。</li>
+              <li class="np" data-g="ai-sales">プリセールスとアフターサポートも担当。学生や法人顧客へのサービス紹介、授業品質のフォロー、導入時の技術的な問題解決。</li>
+              <li>必要に応じて AI エージェントを開発。提携先の中学校向けに、英語・国語（中国語）の客観問題と作文を採点する AI システムを構築し、教員の負担を大きく軽減。</li>
+              <li>必要に応じてローカル RAG ナレッジベースを開発。提携先の製造業企業向けに、SOP、設備・ハードウェアの知識、作業手順に基づく RAG 型 Q&amp;A ナレッジベースを構築し、管理者と現場作業者の検索・学習に活用。</li>
+            </ul>
+            <ul lang="en">
+              <li>Designed AI courses and taught them online: one-to-one with 30+ students, and in corporate training for a number of companies, showing staff how to use AI and what to watch out for.</li>
+              <li class="np" data-g="ai-sales">Worked across pre-sales and after-sales: introduced our services to students and business clients, tracked teaching quality and solved clients’ deployment problems.</li>
+              <li>Built AI agent projects as needed, such as an AI grading system for a partner middle school’s English and Chinese homework, covering objective questions and essays, which greatly cut teachers’ workload.</li>
+              <li>Built local RAG knowledge-base projects as needed, such as a RAG question-answering knowledge base for a partner manufacturer, built on its SOPs, equipment knowledge and operating procedures, for managers and front-line workers to look up and learn from.</li>
+            </ul><ul lang="vi">
+              <li>Thiết kế và giảng dạy trực tuyến các khóa học AI: kèm cặp 1-1 cho hơn 30 học viên và đào tạo doanh nghiệp cho một số công ty, hướng dẫn nhân viên cách sử dụng AI và những điểm cần lưu ý.</li>
+              <li class="np" data-g="ai-sales">Tham gia tư vấn trước bán hàng và hỗ trợ sau bán hàng: giới thiệu dịch vụ cho học viên và khách hàng doanh nghiệp, theo dõi chất lượng giảng dạy và giải quyết các vấn đề triển khai của khách hàng.</li>
+              <li>Phát triển các dự án AI agent theo nhu cầu, ví dụ hệ thống AI chấm bài tập tiếng Anh và ngữ văn cho một trường trung học đối tác, bao gồm câu hỏi khách quan và bài luận, giúp giảm đáng kể khối lượng công việc của giáo viên.</li>
+              <li>Phát triển các dự án cơ sở tri thức RAG cục bộ theo nhu cầu, ví dụ cơ sở tri thức hỏi đáp RAG cho một doanh nghiệp sản xuất đối tác, xây dựng dựa trên SOP, kiến thức thiết bị phần cứng và quy trình vận hành, giúp nhà quản lý và công nhân tuyến đầu tra cứu và học tập.</li>
+            </ul>
+          </li>
+          <!-- 比亚迪 4S 店 -->
+          <li>
+            <div class="when"><span lang="zh-CN">2017 – 2020（2017 实习，2018 转正）</span><span lang="ja">2017年 – 2020年（2017年インターン、2018年正社員）</span><span lang="en">2017 – 2020 (intern 2017, full-time 2018)</span><span lang="vi">2017 – 2020 (thực tập 2017, chính thức 2018)</span></div>
+            <h3><span lang="zh-CN">售后工程师 <span class="org">比亚迪授权经销商 4S 店，安徽</span></span><span lang="ja">アフターサービスエンジニア <span class="org">BYD 正規ディーラー（4S 店）、中国・安徽省</span></span><span lang="en">After-sales Engineer <span class="org">BYD authorized 4S dealership, Anhui, China</span></span><span lang="vi">Kỹ sư hậu mãi <span class="org">Đại lý 4S ủy quyền của BYD, An Huy, Trung Quốc</span></span></h3>
+            <ul lang="zh-CN">
+              <li>实习期作为最早的员工之一，从零参与 4S 店筹建（县级市，覆盖人口约 80 万）；2018 年毕业后转正。</li>
+              <li class="np" data-g="byd-emerg">负责客户车辆道路故障的应急响应：安排拖车将车辆运回门店，同时协调资<span class="nw">源安置车主。</span></li>
+              <li class="np" data-g="byd-coord">按 SOP 组织检测维修：协调各方人员、向厂家订购零件、制作维修报价单。</li>
+              <li>一条龙负责发动机及汽车零部件的检测、故障定位、拆装与更换（如拆装发动机、更换传动链条）；人手不足时也承担钣金和喷漆。</li>
+              <li>在厂家 SOP 的基础上，结合当地实际情况优化售后服务流程。</li>
+              <li>从零建立门店的安全检测、消防管理和日常安全检修制度，负责消防检查对接、隐患排查和设备维护更新。</li>
+            </ul>
+            <ul lang="ja">
+              <li>インターン時に最初期メンバーとして、県級市（商圏人口約80万人）の 4S 店（販売・整備・部品・顧客対応）立ち上げにゼロから参加。2018年の卒業後、正社員に。</li>
+              <li class="np" data-g="byd-emerg">お客様の路上故障への緊急対応を担当。レッカーで車両を店舗へ搬送する手配と、お客様のケアを調整。</li>
+              <li class="np" data-g="byd-coord">SOP に沿った点検・修理を取り仕切り、関係者の調整、メーカーへの部品発注、見積書作成を担当。</li>
+              <li>エンジンや自動車部品の点検、故障箇所の特定、脱着・交換（エンジンの脱着、チェーン交換など）を一貫して担当。人手不足時は板金・塗装も実施。</li>
+              <li>メーカーの SOP をもとに、地域の実情に合わせてアフターサービスの業務フ<span class="nw">ローを改善。</span></li>
+              <li>店舗の安全点検、消防管理、日常の安全保守の仕組みをゼロから構築し、消防検査への対応、リスク点検、設備の保守・更新を担当。</li>
+            </ul>
+            <ul lang="en">
+              <li>As an intern, one of the first people on the team that built the 4S dealership (sales, service, spare parts and customer care) from scratch in a county-level city of about 800,000; went full-time after graduating in 2018.</li>
+              <li class="np" data-g="byd-emerg">Ran emergency response for customer breakdowns on the road: arranged tows back to the store and made sure drivers were looked after.</li>
+              <li class="np" data-g="byd-coord">Managed inspection and repair under our SOP: coordinated staff, ordered parts from the manufacturer and prepared quotes.</li>
+              <li>Handled engine and parts work end to end: inspection, fault diagnosis, removal and replacement (including pulling engines and replacing drive chains); also did panel beating and painting when short-staffed.</li>
+              <li>Adapted the manufacturer’s SOPs to local conditions to improve the after-sales workflow.</li>
+              <li>Built the store’s safety inspection, fire safety and routine maintenance procedures from scratch, and handled fire inspections, hazard checks and equipment upkeep.</li>
+            </ul><ul lang="vi">
+              <li>Trong thời gian thực tập, là một trong những thành viên đầu tiên xây dựng đại lý 4S (bán hàng, dịch vụ, phụ tùng và chăm sóc khách hàng) từ con số không tại một thành phố cấp huyện với khoảng 800.000 dân; trở thành nhân viên chính thức sau khi tốt nghiệp năm 2018.</li>
+              <li class="np" data-g="byd-emerg">Phụ trách ứng phó khẩn cấp khi xe khách hàng gặp sự cố trên đường: điều xe cứu hộ đưa xe về đại lý và hỗ trợ khách hàng.</li>
+              <li class="np" data-g="byd-coord">Quản lý kiểm tra và sửa chữa theo SOP: điều phối nhân sự, đặt phụ tùng từ nhà sản xuất và lập báo giá.</li>
+              <li>Đảm nhận trọn vẹn công việc liên quan đến động cơ và phụ tùng: kiểm tra, chẩn đoán lỗi, tháo lắp và thay thế (bao gồm tháo động cơ và thay xích truyền động); đồng thời làm gò hàn và sơn khi thiếu nhân lực.</li>
+              <li>Điều chỉnh SOP của nhà sản xuất cho phù hợp với điều kiện địa phương nhằm cải thiện quy trình hậu mãi.</li>
+              <li>Xây dựng từ đầu các quy trình kiểm tra an toàn, phòng cháy chữa cháy và bảo dưỡng định kỳ của đại lý, đồng thời phụ trách kiểm tra phòng cháy, rà soát nguy cơ và bảo trì thiết bị.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="when"><span lang="zh-CN">2016 – 2020</span><span lang="ja">2016年 – 2020年</span><span lang="en">2016 – 2020</span><span lang="vi">2016 – 2020</span></div>
+            <h3><span lang="zh-CN">创办人 <span class="org">校内技能分享会与实训实习工作室</span></span><span lang="ja">創設者 <span class="org">学内スキル共有勉強会・研修インターン紹介スタジオ</span></span><span lang="en">Founder <span class="org">Campus skill-sharing group and training-to-internship studio</span></span><span lang="vi">Nhà sáng lập <span class="org">Nhóm chia sẻ kỹ năng và studio đào tạo – thực tập trong trường</span></span></h3>
+            <ul lang="zh-CN"><li class="np" data-g="founder-group">创办并运营技能分享学习小组，定期邀请各行各业的一线工程师和管理者来分享技能与经验。</li><li>以分享会为基础，以工作室形式创办校内实训与实习组织：承接企业的人才需求，按需培训学生，并向企业输送实习生和具备技能的学生。</li><li>工作室运营约 4 年，累计培训学生近 120 人，与当地 4–5 家企业保持稳定合作；新冠疫情开始后停止运营。</li></ul>
+            <ul lang="ja"><li class="np" data-g="founder-group">スキル共有の勉強会を立ち上げて運営し、さまざまな業界の現場エンジニアやマネージャーを招いて、スキルや経験を共有してもらう場を定期的に開催。</li><li>勉強会を土台に、学内の研修・インターン紹介スタジオを創設。企業の人材ニーズを受けて学生を研修し、インターンやスキルを備えた学生を企業へ送り出す仕<span class="nw">組みを構築。</span></li><li>約4年間で延べ約120名の学生を研修し、地元企業4〜5社と継続的に提携。新型コロナウイルス感染症の拡大を受けて運営を終了。</li></ul>
+            <ul lang="en"><li class="np" data-g="founder-group">Started and ran a skill-sharing study group, regularly inviting front-line engineers and managers from many industries to share their skills and experience.</li><li>Built on it to found a campus training-to-internship studio: took on companies’ hiring needs, trained students to match, and placed interns and skilled graduates with those companies.</li><li>Over about four years the studio trained nearly 120 students and kept steady partnerships with 4–5 local companies; it ceased operations with the onset of COVID-19.</li></ul><ul lang="vi"><li class="np" data-g="founder-group">Thành lập và điều hành nhóm học tập chia sẻ kỹ năng, thường xuyên mời kỹ sư và quản lý tuyến đầu từ nhiều ngành chia sẻ kỹ năng và kinh nghiệm.</li><li>Dựa trên nhóm này, thành lập studio đào tạo – thực tập: tiếp nhận nhu cầu nhân sự của doanh nghiệp, đào tạo sinh viên phù hợp và giới thiệu thực tập sinh cũng như sinh viên có kỹ năng cho các doanh nghiệp đó.</li><li>Trong khoảng bốn năm, studio đã đào tạo gần 120 sinh viên và duy trì hợp tác ổn định với 4–5 doanh nghiệp địa phương; studio ngừng hoạt động khi đại dịch COVID-19 bùng phát.</li></ul>
+          </li>
+          <li>
+            <div class="when"><span lang="zh-CN">2014 – 2016</span><span lang="ja">2014年 – 2016年</span><span lang="en">2014 – 2016</span><span lang="vi">2014 – 2016</span></div>
+            <h3><span lang="zh-CN">校园线下活动项目经理 <span class="org">果壳网</span></span><span lang="ja">キャンパスイベント プロジェクトマネージャー <span class="org">果殻網（Guokr）</span></span><span lang="en">Campus Events Project Manager <span class="org">Guokr</span></span><span lang="vi">Quản lý dự án sự kiện trong trường <span class="org">Guokr</span></span></h3>
+            <ul lang="zh-CN"><li>策划和组织校园线下沙龙，邀请嘉宾进行技术分享。</li></ul>
+            <ul lang="ja"><li>キャンパスでのサロンイベントを企画・運営し、ゲストを招いて技術トークを開催。</li></ul>
+            <ul lang="en"><li>Planned and ran on-campus salons, inviting guest speakers to give technology talks.</li></ul><ul lang="vi"><li>Lên kế hoạch và tổ chức các buổi salon trong trường, mời diễn giả chia sẻ về công nghệ.</li></ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="cv-edu">
+        <h2><span lang="zh-CN">教育</span><span lang="ja">学歴</span><span lang="en">Education</span><span lang="vi">Học vấn</span></h2>
+        <ul class="plain">
+          <!-- 博士 -->
+          <li>
+            <div class="when"><span lang="zh-CN">2023.04 – 2027.10（预计）</span><span lang="ja">2023年4月 – 2027年10月（修了予定）</span><span lang="en">Apr 2023 – Oct 2027 (expected)</span><span lang="vi">04/2023 – 10/2027 (dự kiến)</span></div>
+            <h3><span lang="zh-CN">博士在读 <span class="org">北陆先端科学技术大学院大学（JAIST），日本</span></span><span lang="ja">博士後期課程 <span class="org">北陸先端科学技術大学院大学（JAIST）</span></span><span lang="en">PhD candidate <span class="org">Japan Advanced Institute of Science and Technology (JAIST), Japan</span></span><span lang="vi">Nghiên cứu sinh tiến sĩ <span class="org">Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST), Nhật Bản</span></span></h3>
+            <p lang="zh-CN">指导教员：长谷川忍 教授</p><p lang="ja">指導教員：長谷川 忍 教授</p><p lang="en">Supervisor: Prof. Shinobu Hasegawa</p><p lang="vi">Giáo sư hướng dẫn: GS. Shinobu Hasegawa</p>
+            <p class="np" data-g="phd" lang="zh-CN">博士研究：由大语言模型控制的动画教学代理（虚拟形象）。提出从内容（知识图谱）和教学方法两个维度刻画教师的教学风格，并基于大语言模型实现教学内容的抽取、生成、分析与检测；系统支持 2D/3D 虚拟形象及语音、文字交互，承担讲课、答疑与学习陪伴。</p>
+            <p class="np" data-g="phd" lang="ja">博士研究：大規模言語モデルが制御するアニメーション教育エージェント（アバター）。教師の授業スタイルを内容（知識グラフ）と教授法の二つの次元で捉える枠組みを提案し、大規模言語モデルで教材内容の抽出・生成・分析・検出を実現。2D/3D アバターと音声・テキスト対話に対応し、授業・質問対応・学習支援を担う。</p>
+            <p class="np" data-g="phd" lang="en">Doctoral research: an LLM-controlled animated pedagogical agent. Proposed modelling a teacher’s style along two dimensions, content (knowledge graph) and pedagogy, and built LLM-based extraction, generation, analysis and detection of teaching content; the system supports 2D/3D avatars and voice or text dialogue, and handles teaching, Q&amp;A and learning support.</p><p class="np" data-g="phd" lang="vi">Nghiên cứu tiến sĩ: tác tử sư phạm hoạt hình do mô hình ngôn ngữ lớn điều khiển. Đề xuất mô hình hóa phong cách giảng dạy theo hai chiều là nội dung (đồ thị tri thức) và phương pháp sư phạm, đồng thời xây dựng các chức năng trích xuất, tạo, phân tích và phát hiện nội dung giảng dạy dựa trên LLM; hệ thống hỗ trợ nhân vật ảo 2D/3D và đối thoại bằng giọng nói hoặc văn bản, đảm nhận giảng dạy, hỏi đáp và hỗ trợ học tập.</p>
+          </li>
+          <li>
+            <!-- 硕士 -->
+            <div class="when"><span lang="zh-CN">2020.04 – 2023.03</span><span lang="ja">2020年4月 – 2023年3月</span><span lang="en">Apr 2020 – Mar 2023</span><span lang="vi">04/2020 – 03/2023</span></div>
+            <h3><span lang="zh-CN">硕士（信息科学） <span class="org">北陆先端科学技术大学院大学（JAIST），日本</span></span><span lang="ja">修士（情報科学） <span class="org">北陸先端科学技術大学院大学（JAIST）</span></span><span lang="en">Master of Information Science <span class="org">Japan Advanced Institute of Science and Technology (JAIST), Japan</span></span><span lang="vi">Thạc sĩ Khoa học Thông tin <span class="org">Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST), Nhật Bản</span></span></h3>
+            <p class="np" data-g="ms-sup" lang="zh-CN">指导教员：长谷川忍 教授</p><p class="np" data-g="ms-sup" lang="ja">指導教員：長谷川 忍 教授</p><p class="np" data-g="ms-sup" lang="en">Supervisor: Prof. Shinobu Hasegawa</p><p class="np" data-g="ms-sup" lang="vi">Giáo sư hướng dẫn: GS. Shinobu Hasegawa</p>
+            <p class="np" data-g="ms" lang="zh-CN">硕士研究：将 VTuber 式虚拟形象应用于远程教育，验证其对参与度、学习效率和学习效果的影响；结果表明，让学习者选择喜欢的可爱角色能提升学习效果和学习动机。<!-- ✏️ 论文题目待补充 --></p>
+            <p class="np" data-g="ms" lang="ja">修士研究：VTuber 型バーチャルアバターを遠隔教育に応用し、エンゲージメント・学習効率・学習成果への効果を検証し、学習者が好きなかわいいキャラクターを選べると学習成果と意欲が高まることを示した。</p>
+            <p class="np" data-g="ms" lang="en">Thesis research: applied VTuber-style virtual avatars to remote education and tested their effect on engagement, learning efficiency and outcomes; found that letting learners choose a cute character they liked raised outcomes and motivation.</p><p class="np" data-g="ms" lang="vi">Nghiên cứu luận văn: ứng dụng nhân vật ảo phong cách VTuber vào giáo dục từ xa và kiểm chứng tác động đến mức độ tham gia, hiệu quả và kết quả học tập; kết quả cho thấy việc để người học tự chọn nhân vật dễ thương yêu thích giúp nâng cao kết quả và động lực học tập.</p>
+          </li>
+          <!-- 本科 -->
+          <li>
+            <div class="when"><span lang="zh-CN">2014.09 – 2018.06</span><span lang="ja">2014年9月 – 2018年6月</span><span lang="en">Sep 2014 – Jun 2018</span><span lang="vi">09/2014 – 06/2018</span></div>
+            <h3><span lang="zh-CN">学士 信息管理与信息系统 <span class="org">江苏科技大学</span></span><span lang="ja">学士 情報管理・情報システム <span class="org">江蘇科技大学</span></span><span lang="en">Bachelor’s, Information Management and Information Systems <span class="org">Jiangsu University of Science and Technology</span></span><span lang="vi">Cử nhân Quản lý thông tin và Hệ thống thông tin <span class="org">Đại học Khoa học và Công nghệ Giang Tô</span></span></h3>
+            <p lang="zh-CN">毕业设计：基于 RFID 的智慧校园信息管理系统</p>
+            <p lang="ja">卒業研究：RFID を用いたスマートキャンパス情報管理システム</p>
+            <p lang="en">Thesis project: RFID-based smart campus information system</p><p lang="vi">Đồ án tốt nghiệp: hệ thống thông tin khuôn viên thông minh dựa trên RFID</p>
+            <p class="np" data-g="courses" lang="zh-CN">主修课程：管理信息系统、系统工程、项目管理、运筹学、数据结构、数据库原理与应用、Java 程序设计、计算机网络技术与应用</p>
+            <p class="np" data-g="courses" lang="ja">主な履修科目：経営情報システム、システム工学、プロジェクトマネジメント、オペレーションズ・リサーチ、データ構造、データベース原理と応用、Java プログラミング、コンピュータネットワーク技術と応用</p>
+            <p class="np" data-g="courses" lang="en">Core courses: Management Information Systems, Systems Engineering, Project Management, Operations Research, Data Structures, Database Principles, Java Programming, Computer Networks</p><p class="np" data-g="courses" lang="vi">Các môn chính: Hệ thống thông tin quản lý, Kỹ thuật hệ thống, Quản lý dự án, Vận trù học, Cấu trúc dữ liệu, Nguyên lý cơ sở dữ liệu, Lập trình Java, Mạng máy tính</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cv-tools">
+        <h2><span lang="zh-CN">研究工具（开源）</span><span lang="ja">研究用ツール（オープンソース）</span><span lang="en">Research tools (open source)</span><span lang="vi">Công cụ nghiên cứu (mã nguồn mở)</span></h2>
+        <ul class="plain">
+          <li>
+            <h3>TeachingAnalyzer</h3>
+            <p class="np" data-g="tooldesc" lang="zh-CN">分析教师授课中内容与教学动作的组织方式。</p><p class="np" data-g="tooldesc" lang="ja">授業の内容と教授行動の構成を分析。</p><p class="np" data-g="tooldesc" lang="en">Analyzes how lesson content and teaching moves are organized.</p><p class="np" data-g="tooldesc" lang="vi">Phân tích cách tổ chức nội dung bài giảng và hành vi giảng dạy.</p>
+          </li>
+          <li>
+            <h3>LearningStyleTest</h3>
+            <p class="np" data-g="tooldesc" lang="zh-CN">测量学生的学习风格。</p><p class="np" data-g="tooldesc" lang="ja">学生の学習スタイルを測定。</p><p class="np" data-g="tooldesc" lang="en">Measures students’ learning styles.</p><p class="np" data-g="tooldesc" lang="vi">Đo lường phong cách học tập của học sinh.</p>
+          </li>
+          <li>
+            <h3>CorpusForge</h3>
+            <p class="np" data-g="tooldesc" lang="zh-CN">将教学视频转为文字，构建语料数据集。</p><p class="np" data-g="tooldesc" lang="ja">授業動画を文字起こしし、コーパスを構築。</p><p class="np" data-g="tooldesc" lang="en">Turns lecture videos into text corpora.</p><p class="np" data-g="tooldesc" lang="vi">Chuyển video bài giảng thành ngữ liệu văn bản.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 论文标题和作者保持原文 -->
+      <section class="cv-pub">
+        <h2><span lang="zh-CN">论文与发表</span><span lang="ja">論文・発表</span><span lang="en">Publications</span><span lang="vi">Công trình công bố</span></h2>
+        <ul class="plain">
+          <!-- 论文 -->
+          <li>
+            <h3>From scales to features: a systematic review of operationalizing teaching style for the AI era</h3>
+            <p>Yicheng Dong, Shinobu Hasegawa. <i>18th International Conference on Knowledge and Systems Engineering (KSE 2026)</i>, Kanazawa, Japan, 2026.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="sitefoot">
+    <ul>
+      <li><a href="https://github.com/Shinonome-Laboratory">GitHub</a></li>
+    </ul>
+    <span>© 2026 <span lang="zh-CN">董奕成</span><span lang="ja">董奕成</span><span lang="en">Yicheng Dong</span><span lang="vi">Yicheng Dong</span></span>
+  </footer>
+</div>
+<script>
+  // 邮箱只出现在打印 / 导出的 PDF 中，网页上不显示
+  (function () {
+    var u = ["dycsoh", "gmail.com"], el = document.getElementById("cv-email");
+    if (el) { var a = document.createElement("a"); a.href = "mailto:" + u.join("@"); a.textContent = u.join("@"); el.appendChild(a); }
+  })();
+</script>
+</body>
+</html>
